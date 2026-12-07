@@ -1,0 +1,13 @@
+{
+  "name": "designgen-video-agent-example",
+  "version": "0.1.0",
+  "description": "New product in your store, to a short video, to a draft social post, with the DesignGen video API.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node --experimental-strip-types src/agent.ts",
+    "check": "node --experimental-strip-types --check src/agent.ts"
+  }
+}
